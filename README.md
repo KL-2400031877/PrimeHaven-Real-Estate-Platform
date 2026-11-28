@@ -1,16 +1,67 @@
-# React + Vite
+# PrimeHaven – Enterprise Real Estate Listings & Property Visit Scheduling Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+PrimeHaven is a microservices-based real estate platform developed to simplify property management, customer inquiries and property visit scheduling.
 
-Currently, two official plugins are available:
+## Problem Statement
+Traditional real estate management involves manual property searching, availability tracking, customer communication and visit scheduling. These processes are time-consuming and difficult to manage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+PrimeHaven provides a centralized digital platform to overcome these challenges.
 
-## React Compiler
+## Key Features
+- User Registration and Login
+- JWT Authentication and Authorization
+- Property Listing Management
+- Property Search and Filtering
+- Customer Inquiry Management
+- Property Visit Scheduling
+- Property Availability and Status Management
+- Inter-Service Communication
+- Eureka Service Discovery
+- API Gateway and Load Balancing
+- CRUD Operations
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Microservices Architecture
+1. Auth Service – User registration, login and JWT generation.
+2. Property Service – Property listing and management.
+3. Visit Service – Property visit scheduling.
+4. Inquiry Service – Customer inquiry management.
+5. Eureka Server – Service registration and discovery.
+6. API Gateway – Centralized routing and load balancing.
 
-## Expanding the ESLint configuration
+## Technology Stack
+- Frontend: React.js, HTML, CSS, JavaScript
+- Backend: Java, Spring Boot
+- Architecture: Microservices
+- Database: PostgreSQL
+- Security: JWT
+- Service Discovery: Eureka Server
+- API Gateway: Spring Cloud Gateway
+- Testing: JUnit and Mockito
+- API Testing: Postman
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## System Architecture
+The frontend communicates with backend services through API Gateway. Eureka provides service discovery, and microservices communicate using REST APIs and OpenFeign.
+
+## Project Modules
+- Authentication and Authorization
+- Property Management
+- Visit Scheduling
+- Inquiry Management
+- API Gateway Configuration
+- Service Discovery and Load Balancing
+
+## How to Run
+Each Spring Boot microservice can be started independently using Spring Tool Suite or Maven.
+
+The React frontend can be started using:
+
+```bash
+npm install
+npm run dev
+```
+
+Configure database credentials and service URLs using environment-specific configuration before running.
+
+## Conclusion
+PrimeHaven demonstrates the implementation of a secure, modular and scalable real estate platform using Java, Spring Boot and Microservices Architecture.
